@@ -2716,6 +2716,16 @@
     ],
     "package": "All"
   },
+  "Lexus GS 350 2018": {
+    "platform": "LEXUS_GS_350",
+    "make": "Lexus",
+    "brand": "toyota",
+    "model": "GS 350",
+    "year": [
+      "2018"
+    ],
+    "package": "All"
+  },
   "Lexus GS F 2016": {
     "platform": "LEXUS_GS_F",
     "make": "Lexus",

@@ -403,6 +403,12 @@ class CAR(Platforms):
     CarSpecs(wheelbase=3.125, steerRatio=15.0, tireStiffnessFactor=0.444),
     dbc_dict('toyota_nodsu_pt_generated', 'toyota_adas'),
   )
+  LEXUS_GS_350 = PlatformConfig(
+    [ToyotaCarDocs("Lexus GS 350 2018")],
+    CarSpecs(wheelbase=2.84988, steerRatio=13.3, tireStiffnessFactor=0.444),
+    dbc_dict('toyota_new_mc_pt_generated', 'toyota_adas'),
+    flags=ToyotaFlags.UNSUPPORTED_DSU,
+  )
 
 
 def get_platform_codes(fw_versions: list[bytes]) -> dict[bytes, set[bytes]]:
